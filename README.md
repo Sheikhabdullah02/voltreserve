@@ -1,4 +1,4 @@
-# Voltreserve
+# Voltreserve: battery simulations in MATLAB
 
 Three battery questions answered with small MATLAB models: an electric car, a solar home and backup power.
 
